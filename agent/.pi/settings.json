@@ -1,0 +1,13 @@
+{
+  "defaultThinkingLevel": "medium",
+  "retry": {
+    "enabled": true,
+    "maxRetries": 3,
+    "baseDelayMs": 1000,
+    "maxDelayMs": 10000
+  },
+  "images": {
+    "blockImages": true
+  },
+  "quietStartup": true
+}
